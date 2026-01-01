@@ -93,7 +93,7 @@ jobs:
           zip -qr ../agitracker_audit_snapshot_${{ github.sha }}.zip .
 
       - name: Upload artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: agitracker-audit-snapshot-${{ github.sha }}
           path: agitracker_audit_snapshot_${{ github.sha }}.zip
